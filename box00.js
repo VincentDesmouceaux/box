@@ -23,4 +23,7 @@ const box = (width, height) => {
   return str;
 };
 
-console.log(box(5, 3));
+if (require.main === module) {
+  console.log(box(5, 3));
+}
+module.exports = box;
